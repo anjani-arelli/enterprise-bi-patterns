@@ -13,8 +13,8 @@ you're another BI dev: steal anything useful.
 
 | Folder | What's in it |
 |---|---|
-| `dax/` | Reusable DAX patterns — dynamic segmentation, RAG status KPIs, time-intelligence gotchas |
-| `sql/` | Operational SQL I keep reusing — archival/purge jobs, audit logging, SCD Type 2 template |
+| `dax/` | Reusable DAX patterns — dynamic segmentation, RAG status KPIs, time-intelligence gotchas, measure branching |
+| `sql/` | Operational SQL I keep reusing — archival/purge jobs, audit logging, SCD Type 2 template, data-quality checks |
 | `power-bi/` | The non-obvious stuff: performance tuning checklist, RLS at scale, incremental refresh gotchas |
 | `governance/` | PII masking playbook for Azure Synapse — the pattern, not the policy |
 
